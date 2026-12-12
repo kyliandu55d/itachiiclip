@@ -1,3 +1,90 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ItachiiClip · ItachiiClip</title><style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#111}
-h1{font-size:28px}nav a{margin-right:16px}img{border-radius:16px}footer{margin-top:48px;color:#666;font-size:14px}</style></head><body><nav><a href="index.html">Accueil</a><a href="conditions.html">Conditions d'utilisation</a><a href="confidentialite.html">Politique de confidentialité</a></nav><h1>ItachiiClip</h1><img src="icone.png" width="160" alt="ItachiiClip"><p>ItachiiClip est un outil personnel qui publie sur le compte TikTok de son propriétaire des clips courts montés à partir des lives Twitch du streamer Itachi, avec son accord.</p>
-<p>L'outil utilise l'API officielle de TikTok (Login Kit et Content Posting API). Il n'est utilisé que par son propriétaire, sur son propre compte TikTok.</p><footer>Contact : ouvrez une demande sur <a href="https://github.com/kyliandu55d/itachiiclip/issues">github.com/kyliandu55d/itachiiclip/issues</a>.<br>Dernière mise à jour : 10 décembre 2026.</footer></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ItachiiClip Poster · Clips des lives d'Itachi sur TikTok</title>
+<meta name="description" content="ItachiiClip Poster : outil personnel qui monte des clips courts des lives Twitch d'Itachi et les publie sur TikTok via l'API officielle.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="1024x1024" href="icone.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#111;line-height:1.6;background:#fafafa}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{background:#111;color:#fff}
+header .wrap{display:flex;align-items:center;gap:14px;padding:14px 20px}
+header img{border-radius:12px}
+header strong{font-size:20px}
+header nav{margin-left:auto}
+header nav a{color:#fff;margin-left:18px;text-decoration:none;font-size:15px}
+.hero{display:flex;gap:32px;align-items:center;padding:48px 0 24px;flex-wrap:wrap}
+.hero img{border-radius:28px;box-shadow:0 8px 30px rgba(0,0,0,.15)}
+.hero h1{font-size:34px;line-height:1.2;margin:0 0 12px}
+.hero p{font-size:18px;margin:0;color:#333}
+section{padding:24px 0}
+h2{font-size:24px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:17px}
+ol li{margin-bottom:8px}
+.en{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:18px}
+footer{margin-top:32px;background:#111;color:#bbb;font-size:14px}
+footer .wrap{padding:20px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<img src="icone.png" width="44" height="44" alt="ItachiiClip Poster">
+<strong>ItachiiClip Poster</strong>
+<nav><a href="#fonctionnement">Fonctionnement</a><a href="conditions.html">Conditions</a><a href="confidentialite.html">Confidentialité</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<img src="icone.png" width="200" height="200" alt="Icône ItachiiClip Poster">
+<div>
+<h1>Les meilleurs moments des lives d'Itachi, en clips TikTok</h1>
+<p>ItachiiClip Poster est l'outil de bureau qui transforme les lives Twitch du streamer Itachi en clips verticaux courts, puis les publie sur le compte TikTok @kyiro57 (ItachiiClip) grâce à l'API officielle de TikTok. Le montage est fait avec l'accord du streamer.</p>
+</div>
+</div>
+
+<section>
+<h2>Ce que fait l'outil</h2>
+<div class="grid">
+<div class="card"><h3>✂️ Montage des clips</h3>Après chaque live, l'outil repère les moments forts (réactions, moments drôles) et les monte au format vertical 9:16, avec une courte intro titrée.</div>
+<div class="card"><h3>📊 Sélection</h3>Chaque clip reçoit une note. Seuls les meilleurs sont gardés pour la publication, les autres restent en réserve.</div>
+<div class="card"><h3>📤 Publication officielle</h3>L'outil se connecte au compte TikTok avec Login Kit, puis publie avec la Content Posting API (Direct Post). Le titre et la confidentialité sont choisis avant chaque envoi.</div>
+</div>
+</section>
+
+<section id="fonctionnement">
+<h2>Fonctionnement, étape par étape</h2>
+<ol>
+<li><strong>Connexion TikTok</strong> : le propriétaire du compte clique sur « Se connecter avec TikTok ». La page officielle de TikTok s'ouvre et il autorise l'application (scopes <code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code>).</li>
+<li><strong>Infos du créateur</strong> : l'outil affiche le pseudo et la photo du compte connecté, ainsi que les niveaux de confidentialité autorisés par TikTok.</li>
+<li><strong>Choix du clip</strong> : l'utilisateur choisit le clip à publier, vérifie le titre et les hashtags, et sélectionne la confidentialité.</li>
+<li><strong>Consentement</strong> : l'outil affiche la déclaration de TikTok sur l'utilisation de la musique, que l'utilisateur doit accepter.</li>
+<li><strong>Publication</strong> : la vidéo est envoyée à TikTok, puis l'outil suit son statut jusqu'à la confirmation de publication.</li>
+</ol>
+</section>
+
+<section>
+<h2>Qui l'utilise ?</h2>
+<p>ItachiiClip Poster est un outil personnel. Il n'est utilisé que par son propriétaire, sur son propre compte TikTok. Il ne publie jamais sur un autre compte, ne lit aucune donnée d'autres utilisateurs et n'envoie aucune donnée à des tiers. Les jetons de connexion restent sur l'ordinateur du propriétaire. Voir la <a href="confidentialite.html">politique de confidentialité</a> et les <a href="conditions.html">conditions d'utilisation</a>.</p>
+</section>
+
+<section class="en">
+<h2>In English</h2>
+<p><strong>ItachiiClip Poster</strong> is a personal desktop tool. It turns the Twitch live streams of the streamer Itachi (with his permission) into short vertical clips and posts them to its owner's TikTok account (@kyiro57) through TikTok's official Login Kit and Content Posting API (Direct Post). The owner signs in with TikTok, sees the creator info and allowed privacy levels, picks a clip, checks the caption, accepts TikTok's music usage confirmation, and the tool uploads the video and tracks its status until it is published. No data is shared with third parties. See our <a href="conditions.html">Terms of Service</a> and <a href="confidentialite.html">Privacy Policy</a>.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+ItachiiClip Poster · <a href="conditions.html">Conditions d'utilisation / Terms of Service</a> · <a href="confidentialite.html">Politique de confidentialité / Privacy Policy</a><br>
+Contact : <a href="https://github.com/kyliandu55d/itachiiclip/issues">github.com/kyliandu55d/itachiiclip/issues</a> · Dernière mise à jour : 12 décembre 2026.
+</div></footer>
+</body>
+</html>
